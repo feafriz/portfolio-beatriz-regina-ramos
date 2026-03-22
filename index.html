@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Beatriz Regina Ramos</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav class="menu-fixo">
+        <ul class="container">
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        
+        <section id="sobre">
+            <h1>Sobre mim</h1>
+            <p>Olá! Eu sou a Beatriz R. Ramos, tenho 26 anos e moro em Palhoça, SC. Sou uma entusiasta da ciência e da tecnologia, dividindo meu tempo entre a reta final da graduação em Biomedicina (UNISUL) e os estudos em Engenharia de Software (Uninter). No lado criativo, sou empreendedora no ramo de papelaria personalizada e colecionadora de DVDs. Quando não estou estudando ou trabalhando, provavelmente estou assistindo a algum filme de terror (meus favoritos são os clássicos dos anos 2000!) ou explorando novas possibilidades na intersecção entre biotecnologia e IA.</p>
+            <p>Além disso, tenho uma eterna paixão: GATOS!</p>
+            <img src="imagens/mia.jpg" alt="Foto de Beatriz Ramos" class="foto-simples">
+        </section>
+
+        <section id="formacao">
+            <h1>Formação</h1>
+            <p>Minha base profissional começou com a formação no Ensino Médio Integrado em <strong>Comunicação Visual</strong>, onde desenvolvi habilidades sólidas em design gráfico, composição visual e ferramentas de criação. Essa base técnica despertou meu interesse pela intersecção entre estética e funcionalidade, algo que hoje aplico diretamente em meus projetos de software e no meu empreendimento de itens personalizados.</p>
+            <p>Dando continuidade à minha trajetória acadêmica, estou cursando o último ano do bacharelado em <strong>Biomedicina</strong> pela UNISUL, com formatura prevista para agosto de 2026. Atualmente, foco meus estudos em análises clínicas e biotecnologia, realizando meu estágio obrigatório no Laboratório Santa Luzia (Imperial Hospital de Caridade) desde fevereiro de 2026.</p>
+            <p>Para unir o rigor científico da saúde com a precisão tecnológica, também estou em formação no bacharelado de <strong>Engenharia de Software</strong> pela Uninter. Meu objetivo é consolidar conhecimentos em desenvolvimento de sistemas para atuar em áreas complexas como a bioinformática e a inteligência artificial aplicada ao diagnóstico. Complemento esse perfil com fluência nativa em Português e competência técnica em Inglês de nível B2 (intermediário).</p>
+            
+            <div class="curso">
+                <h2>Comunicação Visual</h2>
+                <h3>IFSC - Conclusão em 08/2020</h3>
+                <p>Formação técnica com foco em design gráfico, composição visual, tipografia e ferramentas digitais de criação de layout e identidade visual.</p>
+            </div>
+            
+            <div class="curso">
+                <h2>Biomedicina</h2>
+                <h3>UNISUL - Formatura em 08/2026</h3>
+                <p>Estudos aprofundados em análises clínicas, biologia molecular e biotecnologia, com foco atual na integração de dados biológicos e tecnologia de IA.</p>
+            </div>
+            
+            <div class="curso">
+                <h2>Engenharia de Software</h2>
+                <h3>Uninter - Formatura em 10/2028</h3>
+                <p>Desenvolvimento da lógica de programação, arquitetura de sistemas, algoritmos e estruturas de dados aplicadas à resolução de problemas complexos.</p>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <h1>Portfólio</h1>
+            <p>Aqui estão alguns dos meus trabalhos:</p>
+            <ul>
+                <li><a href="https://drive.google.com/drive/u/0/folders/1VrN_szr5sIGJu7odHVInQ6pE7EqjWGGg" target="_blank">Acesse o repositório completo através do Google Drive</a></li>
+            </ul>
+        </section>
+
+        <section id="contato">
+            <h1>Contato</h1>
+            <form id="meu-formulario">
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" required><br><br>
+
+                <label for="email">E-mail:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="mensagem">Mensagem:</label><br>
+                <textarea id="mensagem" name="mensagem" rows="4" required></textarea><br><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
